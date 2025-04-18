@@ -1,5 +1,6 @@
 # 자바 백준 문제풀이
 ## [Data Structures(자료구조)](https://www.acmicpc.net/problem/tag/175)
  - [AC](https://github.com/corinB/javaStudy/wiki/ACLang(no.5430))
+ - [PS](https://github.com/corinB/javaStudy/wiki/Parenthesis-String(PS))
 
 
