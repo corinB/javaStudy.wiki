@@ -1,4 +1,4 @@
-# [FindThe Minimum(no.11003)](https://www.acmicpc.net/problem/11003)
+# [Find The Minimum(no.11003)](https://www.acmicpc.net/problem/11003)
 ## 문제
 ```
 N개의 수 A1, A2, ..., AN과 L이 주어진다.
