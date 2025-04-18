@@ -2,6 +2,6 @@
 ## [Data Structures(자료구조)](https://www.acmicpc.net/problem/tag/175)
  - [AC](https://github.com/corinB/javaStudy/wiki/ACLang(no.5430))
  - [PS](https://github.com/corinB/javaStudy/wiki/Parenthesis-String(PS))
- - [Find The Minimum](https://github.com/corinB/javaStudy/wiki/FindThe-Minimum(no.11003))
+ - [Find The Minimum](https://github.com/corinB/javaStudy/wiki/Find-The-Minimum(no.11003))
 
 
